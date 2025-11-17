@@ -1,0 +1,56 @@
+# Flutter/Dart specific files
+.dart_tool/
+.packages
+.pub-cache/
+pubspec.lock
+
+# Flutter build outputs
+build/
+
+# iOS
+ios/Flutter/Flutter.podspec
+ios/.generated/
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/flutter-*.framework
+
+# macOS
+macos/Flutter/Flutter.podspec
+macos/.generated/
+macos/Pods/
+macos/Runner.xcworkspace/
+macos/Flutter/flutter-*.framework
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/build/
+android/.idea/
+android/local.properties
+
+# Windows
+windows/.generated/
+windows/build/
+windows/flutter/Flutter.podspec
+
+# Linux
+linux/.generated/
+linux/build/
+linux/flutter/Flutter.podspec
+
+# Web
+web/.dart_tool/
+
+# IDE and Editor folders
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Flutter plugin files
+.flutter-plugins
+.flutter-plugins-dependencies
